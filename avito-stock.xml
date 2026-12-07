@@ -204,21 +204,21 @@
     <Condition>Новое</Condition>
     <AdType>Товар приобретен на продажу</AdType>
     <ProductType>Набор автомобилиста</ProductType>
-    <AccessoryType>Зарядные устройства</AccessoryType>
+    <DeviceSubType>Зарядное устройство</DeviceSubType>
+    <AccessorySubType>Пуско-зарядные устройства</AccessorySubType>
   </Ad>
   <Ad>
     <Id>701</Id>
     <Category>Запчасти и аксессуары</Category>
-    <GoodsType>Аксессуары</GoodsType>
+    <GoodsType>Багажники и фаркопы</GoodsType>
     <Title>багажник LUX Хантер Renault Duster 2021-- на</Title>
     <Description>багажник LUX Хантер Renault Duster 2021-- на рейлинги серебро</Description>
     <Price>9800</Price>
     <Stock>1</Stock>
     <Condition>Новое</Condition>
     <AdType>Товар приобретен на продажу</AdType>
-    <ProductType>Защита и декор</ProductType>
+    <ProductType>Поперечные дуги и комплектующие</ProductType>
     <Brand>LUX</Brand>
-    <AccessoryType>Багажники на крышу</AccessoryType>
   </Ad>
   <Ad>
     <Id>13157</Id>
