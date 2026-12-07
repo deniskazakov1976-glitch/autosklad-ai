@@ -12,6 +12,9 @@
     <Condition>Новое</Condition>
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
+    <MatType>Чехол на сиденье</MatType>
+    <Brand>ORION</Brand>
+    <Material>Экокожа</Material>
   </Ad>
   <Ad>
     <Id>26068</Id>
@@ -25,6 +28,9 @@
     <Condition>Новое</Condition>
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
+    <MatType>Чехол на сиденье</MatType>
+    <Brand>ORION</Brand>
+    <Material>Экокожа</Material>
   </Ad>
   <Ad>
     <Id>8021</Id>
@@ -38,6 +44,9 @@
     <Condition>Новое</Condition>
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
+    <MatType>Чехол на сиденье</MatType>
+    <Brand>ORION</Brand>
+    <Material>Экокожа</Material>
   </Ad>
   <Ad>
     <Id>25984</Id>
@@ -51,6 +60,9 @@
     <Condition>Новое</Condition>
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
+    <MatType>Чехол на сиденье</MatType>
+    <Brand>ORION</Brand>
+    <Material>Экокожа</Material>
   </Ad>
   <Ad>
     <Id>16910</Id>
@@ -64,6 +76,9 @@
     <Condition>Новое</Condition>
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
+    <MatType>Чехол на сиденье</MatType>
+    <Brand>ORION</Brand>
+    <Material>Экокожа</Material>
   </Ad>
   <Ad>
     <Id>7927</Id>
@@ -77,6 +92,9 @@
     <Condition>Новое</Condition>
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
+    <MatType>Чехол на сиденье</MatType>
+    <Brand>ORION</Brand>
+    <Material>Экокожа</Material>
   </Ad>
   <Ad>
     <Id>26837</Id>
@@ -90,6 +108,9 @@
     <Condition>Новое</Condition>
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
+    <MatType>Чехол на сиденье</MatType>
+    <Brand>Петров</Brand>
+    <Material>Экокожа</Material>
   </Ad>
   <Ad>
     <Id>28071</Id>
@@ -103,6 +124,9 @@
     <Condition>Новое</Condition>
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
+    <Brand>Seintex</Brand>
+    <CoverType>Коврики в салон</CoverType>
+    <Material>Резина</Material>
   </Ad>
   <Ad>
     <Id>27269</Id>
@@ -116,6 +140,9 @@
     <Condition>Новое</Condition>
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
+    <Brand>Seintex</Brand>
+    <CoverType>Коврики в салон</CoverType>
+    <Material>Резина</Material>
   </Ad>
   <Ad>
     <Id>23985</Id>
@@ -129,6 +156,9 @@
     <Condition>Новое</Condition>
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
+    <Brand>Seintex</Brand>
+    <CoverType>Коврики в салон</CoverType>
+    <Material>Резина</Material>
   </Ad>
   <Ad>
     <Id>9818</Id>
@@ -140,6 +170,9 @@
     <Stock>1</Stock>
     <Condition>Новое</Condition>
     <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Защита и декор</ProductType>
+    <Brand>COBRA</Brand>
+    <AccessoryType>Дефлекторы</AccessoryType>
   </Ad>
   <Ad>
     <Id>13010</Id>
@@ -151,11 +184,14 @@
     <Stock>1</Stock>
     <Condition>Новое</Condition>
     <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Защита и декор</ProductType>
+    <Brand>SIM</Brand>
+    <AccessoryType>Дефлекторы</AccessoryType>
   </Ad>
   <Ad>
     <Id>10517</Id>
     <Category>Запчасти и аксессуары</Category>
-    <GoodsType>Оборудование и инструменты</GoodsType>
+    <GoodsType>Аксессуары</GoodsType>
     <Title>зар.ус-во ВЫМПЕЛ 55 предпуск.(+ д/литиевых акк.)</Title>
     <Description>зар.ус-во ВЫМПЕЛ 55 предпуск.(+ д/литиевых акк.)</Description>
     <Price>6650</Price>
@@ -165,6 +201,8 @@
     </Images>
     <Condition>Новое</Condition>
     <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Набор автомобилиста</ProductType>
+    <AccessoryType>Зарядные устройства</AccessoryType>
   </Ad>
   <Ad>
     <Id>701</Id>
@@ -176,6 +214,9 @@
     <Stock>1</Stock>
     <Condition>Новое</Condition>
     <AdType>Товар приобретен на продажу</AdType>
+    <ProductType>Багажники и фаркопы</ProductType>
+    <Brand>LUX</Brand>
+    <AccessoryType>Багажники на крышу</AccessoryType>
   </Ad>
   <Ad>
     <Id>13157</Id>
