@@ -13,7 +13,7 @@
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
     <MatType>Чехол на сиденье</MatType>
-    <Brand>ORION</Brand>
+    <Brand>Орион</Brand>
     <Material>Экокожа</Material>
   </Ad>
   <Ad>
@@ -29,7 +29,7 @@
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
     <MatType>Чехол на сиденье</MatType>
-    <Brand>ORION</Brand>
+    <Brand>Орион</Brand>
     <Material>Экокожа</Material>
   </Ad>
   <Ad>
@@ -45,7 +45,7 @@
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
     <MatType>Чехол на сиденье</MatType>
-    <Brand>ORION</Brand>
+    <Brand>Орион</Brand>
     <Material>Экокожа</Material>
   </Ad>
   <Ad>
@@ -61,7 +61,7 @@
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
     <MatType>Чехол на сиденье</MatType>
-    <Brand>ORION</Brand>
+    <Brand>Орион</Brand>
     <Material>Экокожа</Material>
   </Ad>
   <Ad>
@@ -77,7 +77,7 @@
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
     <MatType>Чехол на сиденье</MatType>
-    <Brand>ORION</Brand>
+    <Brand>Орион</Brand>
     <Material>Экокожа</Material>
   </Ad>
   <Ad>
@@ -93,7 +93,7 @@
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
     <MatType>Чехол на сиденье</MatType>
-    <Brand>ORION</Brand>
+    <Brand>Орион</Brand>
     <Material>Экокожа</Material>
   </Ad>
   <Ad>
@@ -173,6 +173,7 @@
     <ProductType>Защита и декор</ProductType>
     <Brand>COBRA</Brand>
     <AccessoryType>Дефлекторы</AccessoryType>
+    <InstallationLocation>Капот</InstallationLocation>
   </Ad>
   <Ad>
     <Id>13010</Id>
@@ -187,6 +188,7 @@
     <ProductType>Защита и декор</ProductType>
     <Brand>SIM</Brand>
     <AccessoryType>Дефлекторы</AccessoryType>
+    <InstallationLocation>Капот</InstallationLocation>
   </Ad>
   <Ad>
     <Id>10517</Id>
@@ -214,7 +216,7 @@
     <Stock>1</Stock>
     <Condition>Новое</Condition>
     <AdType>Товар приобретен на продажу</AdType>
-    <ProductType>Багажники и фаркопы</ProductType>
+    <ProductType>Защита и декор</ProductType>
     <Brand>LUX</Brand>
     <AccessoryType>Багажники на крышу</AccessoryType>
   </Ad>
