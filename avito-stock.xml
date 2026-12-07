@@ -13,7 +13,7 @@
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
     <MatType>Чехол на сиденье</MatType>
-    <Brand>Орион</Brand>
+    <Brand>Без бренда</Brand>
     <Material>Экокожа</Material>
   </Ad>
   <Ad>
@@ -29,7 +29,7 @@
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
     <MatType>Чехол на сиденье</MatType>
-    <Brand>Орион</Brand>
+    <Brand>Без бренда</Brand>
     <Material>Экокожа</Material>
   </Ad>
   <Ad>
@@ -45,7 +45,7 @@
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
     <MatType>Чехол на сиденье</MatType>
-    <Brand>Орион</Brand>
+    <Brand>Без бренда</Brand>
     <Material>Экокожа</Material>
   </Ad>
   <Ad>
@@ -61,7 +61,7 @@
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
     <MatType>Чехол на сиденье</MatType>
-    <Brand>Орион</Brand>
+    <Brand>Без бренда</Brand>
     <Material>Экокожа</Material>
   </Ad>
   <Ad>
@@ -77,7 +77,7 @@
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
     <MatType>Чехол на сиденье</MatType>
-    <Brand>Орион</Brand>
+    <Brand>Без бренда</Brand>
     <Material>Экокожа</Material>
   </Ad>
   <Ad>
@@ -93,7 +93,7 @@
     <ProductType>Для салона</ProductType>
     <AdType>Товар приобретен на продажу</AdType>
     <MatType>Чехол на сиденье</MatType>
-    <Brand>Орион</Brand>
+    <Brand>Без бренда</Brand>
     <Material>Экокожа</Material>
   </Ad>
   <Ad>
@@ -206,6 +206,8 @@
     <ProductType>Набор автомобилиста</ProductType>
     <DeviceSubType>Зарядное устройство</DeviceSubType>
     <AccessorySubType>Пуско-зарядные устройства</AccessorySubType>
+    <CarBatteryVoltage>12 В</CarBatteryVoltage>
+    <Brand>ВЫМПЕЛ</Brand>
   </Ad>
   <Ad>
     <Id>701</Id>
@@ -230,5 +232,7 @@
     <Stock>1</Stock>
     <Condition>Новое</Condition>
     <AdType>Товар приобретен на продажу</AdType>
+    <AccessoryType>Дополнительный свет</AccessoryType>
+    <ProductType>Защита и декор</ProductType>
   </Ad>
 </Ads>
