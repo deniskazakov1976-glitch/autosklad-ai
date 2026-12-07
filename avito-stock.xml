@@ -233,6 +233,7 @@
     <Condition>Новое</Condition>
     <AdType>Товар приобретен на продажу</AdType>
     <AccessoryType>Дополнительный свет</AccessoryType>
+    <LightSource>Светодиодный (LED)</LightSource>
     <ProductType>Защита и декор</ProductType>
   </Ad>
 </Ads>
