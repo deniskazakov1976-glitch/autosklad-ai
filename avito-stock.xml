@@ -203,26 +203,6 @@
     <InstallationLocation>Капот</InstallationLocation>
   </Ad>
   <Ad>
-    <Id>10517</Id>
-    <Address>Пермский край, Пермь, Ижевская улица, 27</Address>
-    <Category>Запчасти и аксессуары</Category>
-    <GoodsType>Аксессуары</GoodsType>
-    <Title>зар.ус-во ВЫМПЕЛ 55 предпуск.(+ д/литиевых акк.)</Title>
-    <Description>зар.ус-во ВЫМПЕЛ 55 предпуск.(+ д/литиевых акк.)</Description>
-    <Price>6650</Price>
-    <Stock>1</Stock>
-    <Images>
-      <Image url="https://orionspb.ru/upload/iblock/c31/2012_3.jpg" />
-    </Images>
-    <Condition>Новое</Condition>
-    <AdType>Товар приобретен на продажу</AdType>
-    <ProductType>Набор автомобилиста</ProductType>
-    <DeviceSubType>Зарядное устройство</DeviceSubType>
-    <AccessorySubType>Пуско-зарядные устройства</AccessorySubType>
-    <CarBatteryVoltage>12 В</CarBatteryVoltage>
-    <Brand>ВЫМПЕЛ</Brand>
-  </Ad>
-  <Ad>
     <Id>701</Id>
     <Address>Пермский край, Пермь, Ижевская улица, 27</Address>
     <Category>Запчасти и аксессуары</Category>
